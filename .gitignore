@@ -1,0 +1,7 @@
+dotfiles/
+.env
+# this is my virtual disk, do not copy
+# the project files are all here
+# this folder is massive
+# you have been warned
+vdisk/

@@ -1,0 +1,22 @@
+services:
+  dev:
+    container_name: ubu
+    build:
+      context: .
+    stdin_open: true
+    tty: true
+    #environment:
+    #  - ANTHROPIC_API_KEY
+    env_file:
+      - .env
+    volumes:
+      - claude_state:/root/claude
+      - ./vdisk:/vdisk
+    #volumes:
+    #  - dev_data:/vdisk
+    #  ...
+    #volumes:
+    #  dev_data
+
+volumes:
+  claude_state:
